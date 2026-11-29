@@ -1,0 +1,13 @@
+<catalog>
+{% for item in products %}
+  <product id="{{ item.id }}">
+    <name>{{ item.name }}</name>
+    <price>${{ item.price }}</price>
+    <in_stock>{{ "Yes" if item.stock > 0 else "Out of Stock" }}</in_stock>
+  </product>
+{% endfor %}
+</catalog>
+
+<customer_query>
+{{ customer_question }}
+</customer_query>

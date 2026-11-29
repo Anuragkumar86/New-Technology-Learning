@@ -1,0 +1,7 @@
+{# Version: v1.0.0 | Basic ticket classifier #}
+Classify this customer support message into [BILLING, TECHNICAL, SHIPPING, OTHER].
+Reply ONLY with raw JSON: {"category": "...", "summary": "max 10 words"}.
+
+<message>
+{{ customer_message }}
+</message>
